@@ -19,13 +19,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 September 2023 - To: 31 October 2026
+From: 10 September 2023 - To: 30 November 2026
 
-TypeScript                    356 hrs 36 mins       #####--------------------   20.83 %
-PHP                           328 hrs 40 mins       #####--------------------   19.20 %
-Nix                           169 hrs 37 mins       ##-----------------------   09.91 %
-Python                        113 hrs 10 mins       ##-----------------------   06.61 %
-Other                         89 hrs 56 mins        #------------------------   05.25 %
+TypeScript                    356 hrs 36 mins       #####--------------------   20.78 %
+PHP                           328 hrs 40 mins       #####--------------------   19.15 %
+Nix                           171 hrs 29 mins       ##-----------------------   09.99 %
+Python                        113 hrs 11 mins       ##-----------------------   06.60 %
+Other                         90 hrs                #------------------------   05.24 %
 ```
 
 <!--END_SECTION:waka-->
